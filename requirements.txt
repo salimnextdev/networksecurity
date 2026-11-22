@@ -3,5 +3,6 @@ pandas==2.2.3
 numpy
 pymongo
 certifi
+pymongo[srv]==3.6
 
 ##-e .
